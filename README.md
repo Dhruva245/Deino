@@ -1,4 +1,4 @@
-# Deino — in-house biped robot
+# Deino a biped robot
 
 Deino is an in-house , wheel-legged biped robot. This repository contains the original mesh-based MuJoCo model, its simulation scene, a multi-candidate PID gain search, and the latest SAC forward-locomotion training code. The robot XML, scene, link geometry, joint layout, and original CAD mesh names are preserved.
 
