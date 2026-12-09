@@ -1,0 +1,9 @@
+actuator,joint,control_type,control_range,force_range,units,notes
+R_hip_roll,R_hip_roll,position servo,-0.5 0.5,-8 8,rad,joint range preserved from original
+R_hip_pitch,R_hip_pitch,position servo,-1.3 1.3,-8 8,rad,joint range preserved from original
+R_knee,R_knee,position servo,-1.2354 1.4,-8 8,rad,joint range preserved from original
+R_wheel,R_wheel,torque motor,-3 3,-3 3,ctrl / Nm,continuous rotation; torque cap is provisional
+L_hip_roll,L_hip_roll,position servo,-0.5 0.5,-8 8,rad,joint range preserved from original
+L_hip_pitch,L_hip_pitch,position servo,-1.3 1.3,-8 8,rad,joint range preserved from original
+L_knee,L_knee,position servo,-1.2352 1.4,-8 8,rad,joint range preserved from original
+L_wheel,L_wheel,torque motor,-3 3,-3 3,ctrl / Nm,continuous rotation; torque cap is provisional

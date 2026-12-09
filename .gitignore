@@ -1,0 +1,157 @@
+# Deino — generated files, local environments and editor noise
+# Keep robot XML, CAD assets, limit tables, source code and documentation tracked.
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pybuild/
+*.egg-info/
+.eggs/
+build/
+dist/
+site-packages/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version.local
+
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+
+# -----------------------------------------------------------------------------
+# SAC / reinforcement-learning outputs
+# -----------------------------------------------------------------------------
+# Checkpoints and trained policies (including Stable-Baselines3 .zip models)
+**/checkpoints/
+**/checkpoint/
+**/ckpt/
+**/ckpts/
+**/models/
+**/best_model.zip
+**/rl_model_*.zip
+**/sac_model_*.zip
+*.ckpt
+*.checkpoint
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.replay
+replay_buffer*
+
+# Array dumps, rollout data and training metrics generated at runtime
+*.npy
+*.npz
+*.tfevents.*
+events.out.tfevents.*
+monitor.csv
+progress.csv
+
+# Experiment trackers and logs
+wandb/
+mlruns/
+.tensorboard/.
+tensorboard/
+tb_logs/
+logs/
+runs/
+sac_logs/
+outputs/
+artifacts/
+eval_logs/
+
+# Training/evaluation recordings
+videos/
+recordings/
+*.mp4
+*.avi
+*.mkv
+*.gif
+
+# -----------------------------------------------------------------------------
+# MuJoCo generated files
+# -----------------------------------------------------------------------------
+*.mjb
+*.mjr
+*.mjlog
+*.mjstate
+
+# Generated tuning/test output (keep actuator_limits.csv and joint_limits.csv)
+pid_tuning_history.csv
+stand_trial*.csv
+best_stand_gains.json
+
+# Crash dumps
+core
+core.*
+
+# -----------------------------------------------------------------------------
+# CAD temporary/export leftovers — do not ignore the actual required STL assets
+# -----------------------------------------------------------------------------
+*.stl.bak
+*.stl.tmp
+*.step.bak
+*.stp.bak
+*.iges.bak
+*.igs.bak
+
+# -----------------------------------------------------------------------------
+# Git metadata and submodules
+# -----------------------------------------------------------------------------
+# Git manages the root .git directory itself. This also avoids accidentally
+# adding nested repository metadata copied into the working tree.
+.git/
+**/.git/
+
+# Keep .gitmodules and intentional submodule entries tracked: they describe the
+# repository's dependencies. Add a specific submodule path below only when you
+# intentionally want it excluded from this parent repository.
+# /path/to/optional-submodule/
+
+# -----------------------------------------------------------------------------
+# GitHub Actions / local workflow runners
+# -----------------------------------------------------------------------------
+# Keep .github/workflows/*.yml tracked; workflow definitions are source code.
+.act/
+.github/_work/
+.github/actions-cache/
+
+# -----------------------------------------------------------------------------
+# Editors and operating systems
+# -----------------------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archives and local packaging output
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z

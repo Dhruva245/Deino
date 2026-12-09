@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mujoco model="Deino_Training_Scene">
+  <include file="deino.xml"/>
+  <statistic center="0 0 0.18" extent="0.8"/>
+  <visual>
+    <headlight diffuse="0.82 0.82 0.82" ambient="0.36 0.36 0.36" specular="0.22 0.22 0.22"/>
+    <global azimuth="140" elevation="-18" offwidth="1600" offheight="1000"/>
+    <quality shadowsize="4096" offsamples="4"/>
+    <map znear="0.01" zfar="20"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.44 0.45 0.47" rgb2="0.08 0.08 0.09" width="512" height="3072"/>
+    <texture type="2d" name="floor_grid" builtin="checker" mark="edge"
+             rgb1="0.21 0.22 0.24" rgb2="0.13 0.14 0.15" markrgb="0.42 0.43 0.45"
+             width="300" height="300"/>
+    <material name="floor_material" texture="floor_grid" texuniform="true" texrepeat="6 6" reflectance="0.06"/>
+  </asset>
+  <worldbody>
+    <light name="key_light" pos="1.5 -2.0 3.0" dir="-0.25 0.35 -1" directional="true"
+           diffuse="0.95 0.95 0.95" specular="0.28 0.28 0.28"/>
+    <light name="fill_light" pos="-2.0 -0.5 2.0" dir="0.4 0.15 -1" directional="true"
+           diffuse="0.48 0.48 0.48" specular="0.10 0.10 0.10"/>
+    <light name="rim_light" pos="0.2 2.0 2.8" dir="0 -0.5 -1" directional="true"
+           diffuse="0.32 0.32 0.32" specular="0.16 0.16 0.16"/>
+    <geom name="floor" type="plane" size="0 0 0.1" material="floor_material"
+          contype="1" conaffinity="1" condim="4" friction="1.2 0.01 0.001"
+          solref="0.008 1" solimp="0.95 0.99 0.001"/>
+    <camera name="overview" pos="0.85 -1.35 0.82" xyaxes="0.84623284 0.53281327 0 -0.19838355 0.31507976 0.92809952" fovy="45"/>
+  </worldbody>
+</mujoco>

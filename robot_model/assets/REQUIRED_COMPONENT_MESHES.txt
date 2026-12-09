@@ -1,0 +1,49 @@
+The original deino.xml references these individual component meshes.
+Copy the exact files exported from the CAD assembly into this assets/ folder.
+Do not substitute the assembled Deino_assembled_reference.stl for each part: that would
+duplicate the full robot on every link and break moving visuals.
+
+R_wheel_wheel_00.stl
+L_wheel_wheel_01.stl
+R_wheel_motor_disc60_02.stl
+R_wheel_motor_disc50_03.stl
+R_shank_motor_stator_04.stl
+R_wheel_motor_cap_05.stl
+R_shank_motor_flange_06.stl
+L_wheel_motor_disc60_07.stl
+L_wheel_motor_disc50_08.stl
+L_shank_motor_stator_09.stl
+L_wheel_motor_cap_10.stl
+R_shank_link_11.stl
+R_shank_motor_disc60_12.stl
+R_shank_motor_disc50_13.stl
+R_thigh_motor_stator_14.stl
+R_shank_motor_cap_15.stl
+L_shank_link_16.stl
+L_shank_motor_disc60_17.stl
+L_shank_motor_disc50_18.stl
+L_thigh_motor_stator_19.stl
+L_shank_motor_cap_20.stl
+L_thigh_link_21.stl
+R_hub_motor_disc60_22.stl
+R_hub_motor_disc50_23.stl
+base_motor_stator_24.stl
+R_hub_motor_cap_25.stl
+base_motor_flange_26.stl
+L_thigh_motor_disc60_27.stl
+L_thigh_motor_disc50_28.stl
+L_hub_motor_stator_29.stl
+L_thigh_motor_cap_30.stl
+R_thigh_motor_disc60_31.stl
+R_thigh_motor_disc50_32.stl
+R_hub_motor_stator_33.stl
+R_thigh_motor_cap_34.stl
+L_hub_motor_disc60_35.stl
+L_hub_motor_disc50_36.stl
+base_motor_stator_37.stl
+L_hub_motor_cap_38.stl
+L_hub_hub_39.stl
+R_thigh_link_40.stl
+R_hub_hub_41.stl
+base_body_shell_42.stl
+base_dome_43.stl
